@@ -1,0 +1,4 @@
+local MarketplaceService = game:GetService("MarketplaceService")
+local player = game.Players.LocalPlayer
+MarketplaceService:SignalPromptProductPurchaseFinished(player.UserId, 3396557358, true)
+MarketplaceService:SignalPromptProductPurchaseFinished(player.UserId, 3396558051, true)
